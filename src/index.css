@@ -105,7 +105,7 @@ a:focus-visible {
 }
 
 .eyepal {
-  background: #2f5f49;
+  background: #315b47;
   color: #f3f8ef;
   padding-block: clamp(56px, 8vw, 96px);
   overflow: hidden;
@@ -140,29 +140,17 @@ a:focus-visible {
   font-weight: 600;
 }
 .eyes {
-  --x: 0.6;
-  --y: -0.5;
+  --x: 0.5;
   display: flex;
-  gap: 16px;
+  gap: 8px;
 }
-.eyes span {
-  position: relative;
-  width: 104px;
-  height: 58px;
-  border-radius: 58px;
-  background: #fffdf8;
-  overflow: hidden;
+.eyes svg {
+  width: 118px;
 }
-.eyes i {
-  position: absolute;
-  width: 38px;
-  height: 38px;
-  left: 33px;
-  top: 10px;
-  border-radius: 50%;
-  background: #16301f;
-  transform: translate(calc(var(--x) * 26px), calc(var(--y) * 9px));
-  transition: transform 0.12s ease-out;
+.pupil {
+  fill: #315b47;
+  transform: translateX(calc(var(--x) * 3px));
+  transition: transform 0.15s ease-out;
 }
 .shots {
   position: relative;
@@ -257,7 +245,7 @@ footer a {
   html {
     scroll-behavior: auto;
   }
-  .eyes i {
+  .pupil {
     transition: none;
   }
 }

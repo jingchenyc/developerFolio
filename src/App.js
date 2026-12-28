@@ -36,6 +36,14 @@ export default function App() {
         <section className="hero wrap">
           <h1>{person.headline}</h1>
           <p>{person.intro}</p>
+          <p className="links">
+            <Out url={person.resume}>Resume (PDF)</Out>
+            {person.links.map(link => (
+              <Out key={link.url} url={link.url}>
+                {link.label}
+              </Out>
+            ))}
+          </p>
         </section>
 
         <section id="projects" aria-label="Projects">

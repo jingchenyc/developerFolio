@@ -7,6 +7,7 @@ export const person = {
   intro:
     "I'm Jing, a software engineer finishing a master's at Carnegie Mellon. I've worked on bookings, payments and event pipelines, the kind of code that fails quietly unless someone checks.",
   email: "jingchenyc@gmail.com",
+  resume: `${process.env.PUBLIC_URL}/Jing-Chen-Resume.pdf`,
   links: [
     {label: "GitHub", url: "https://github.com/jingchenyc"},
     {label: "LinkedIn", url: "https://www.linkedin.com/in/yi-chun-chen-tw/"}
@@ -50,8 +51,8 @@ export const projectsNote =
 export const experience = [
   {
     company: "TikTok",
-    role: "Software Engineer Intern",
-    date: "Summer 2026",
+    role: "Software Engineer Intern in Testing",
+    date: "May – Aug 2026",
     points: [
       "Built a Kafka pipeline that recalculates daily screen time from raw events and flags mismatches with production.",
       "Added event replay, so a mismatch can be reproduced in a test environment and the fix checked against the same input.",
@@ -61,14 +62,15 @@ export const experience = [
   {
     company: "SpeakDuo",
     role: "Software Engineer Intern",
+    date: "Jan – May 2025",
     points: [
       "Built a multi-stage Celery pipeline that turns over 3,000 hours of lesson recordings a month into AI feedback.",
       "Cut the recovery script's peak memory by 75% with database-side filtering and cursor batching."
     ]
   },
   {
-    company: "Firewall",
-    role: "Software Engineer, Backend",
+    company: "Firewall Enterprise",
+    role: "Software Engineer",
     date: "Nov 2023 – Aug 2024",
     points: [
       "Built booking APIs in Laravel, using MySQL transactions and row locks to prevent overlapping reservations.",
@@ -88,7 +90,7 @@ export const experience = [
 export const education = [
   {
     school: "Carnegie Mellon University",
-    degree: "Master of Science in Software Management",
+    degree: "Master of Science in Software Engineering",
     date: "Aug 2025 – Dec 2026"
   },
   {
