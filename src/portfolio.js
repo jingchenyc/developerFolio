@@ -94,11 +94,6 @@ export const education = [
     date: "Aug 2025 – Dec 2026"
   },
   {
-    school: "Northeastern University",
-    degree: "Graduate study in Information Systems",
-    date: "Sep 2024 – Jan 2025"
-  },
-  {
     school: "National Taiwan University",
     degree: "Bachelor of Business Administration",
     date: "Sep 2016 – Jun 2020"
