@@ -102,6 +102,10 @@ export const education = [
 
 export const writing = [
   {
+    title: "A Case Study on Improving Extensibility in Open Source Projects",
+    url: "https://www.linkedin.com/pulse/case-study-improving-extensibility-open-source-projects-yichun-chen-o1fic/"
+  },
+  {
     title: "Cracking Coding: Proven Paths to Learn Programming",
     url: "https://jingchenyc.medium.com/cracking-coding-proven-paths-to-learn-programming-cfdc18ba75c3"
   },
